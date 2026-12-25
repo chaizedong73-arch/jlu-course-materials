@@ -1,0 +1,52 @@
+name: 课程投稿检查
+on:
+  issues:
+    types: [opened, edited]
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+permissions:
+  issues: write
+  pull-requests: read
+  contents: read
+jobs:
+  validate:
+    if: github.event_name == 'pull_request' || startsWith(github.event.issue.title, '[投稿]')
+    runs-on: ubuntu-latest
+    steps:
+      - name: 核对投稿字段与目录
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: python
+        run: |
+          import re
+          def validate(body,paths):
+              keys=['专业全称','学期','课程全称','资料说明','来源及授权']
+              parts=re.split(r'(?m)^### +([^\n]+)\n',re.sub(r'<!--.*?-->','',body.replace('\r',''),flags=re.S))
+              values=dict(zip(parts[1::2],(x.strip() for x in parts[2::2])))
+              errors=['请补充'+k for k in keys if values.get(k,'') in ('','_No response_','待填','无')]
+              if errors:return errors
+              if not re.fullmatch('第(?:[一二三四五六七八九十]|十[一二])学期',values['学期']):errors.append('学期格式示例：第五学期')
+              prefix=[values[k] for k in keys[:3]]
+              for path in paths:
+                  if path in ('README.md','catalog.json'):continue
+                  bits=path.split('/')
+                  if len(bits)!=4 or bits[:3]!=prefix:errors.append('请按专业全称/第几学期/课程全称/文件名放置资料');break
+              return errors
+          import json,os,urllib.request
+          event=json.load(open(os.environ['GITHUB_EVENT_PATH']))
+          issue=event.get('issue')
+          item=issue or event['pull_request']
+          def request(url,data=None):
+              req=urllib.request.Request(url,data=json.dumps(data).encode() if data else None,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Content-Type':'application/json'})
+              return json.load(urllib.request.urlopen(req,timeout=20))
+          paths=[]
+          if not issue:
+              if item['changed_files']>3000:raise SystemExit('请拆分为更小的投稿')
+              for page in range(1,(item['changed_files']+99)//100+1):
+                  files=request(item['url']+'/files?per_page=100&page='+str(page))
+                  paths.extend(x['filename'] for x in files if x['status']!='removed')
+          errors=validate(item['body'] or '',paths)
+          if errors:
+              msg='暂不收录：'+'；'.join(errors)+'。请按投稿模板修改。'
+              if issue:request(issue['comments_url'],{'body':msg})
+              raise SystemExit(msg)
