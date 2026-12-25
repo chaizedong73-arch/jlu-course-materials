@@ -11,10 +11,10 @@
         "author": "共建站整理",
         "source": "12 讲与补充资料",
         "rights": "原件待审核",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/集成电路科学与技术/第五学期/多传感器信息融合"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第五学期/多传感器信息融合"
       }
     ],
-    "major": "集成电路科学与技术",
+    "major": "计算机科学与技术",
     "semester": "第五学期"
   },
   {
@@ -22,24 +22,6 @@
     "college": "",
     "code": "",
     "resources": []
-  },
-  {
-    "name": "嵌入式系统",
-    "college": "",
-    "code": "",
-    "resources": [
-      {
-        "title": "先试一条 ARM 指令｜课件、作业与参考解析",
-        "term": "2026 秋",
-        "type": "开卷导读",
-        "author": "共建站整理",
-        "source": "第 1—5 章",
-        "rights": "原件待审核",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/集成电路科学与技术/第五学期/嵌入式系统"
-      }
-    ],
-    "major": "集成电路科学与技术",
-    "semester": "第五学期"
   },
   {
     "name": "离散数学",
@@ -422,6 +404,15 @@
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
         "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第五学期/嵌入式系统"
+      },
+      {
+        "title": "先试一条 ARM 指令｜课件、作业与参考解析",
+        "term": "2026 秋",
+        "type": "开卷导读",
+        "author": "共建站整理",
+        "source": "第 1—5 章",
+        "rights": "原件待审核",
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第五学期/嵌入式系统"
       }
     ]
   },
@@ -584,6 +575,24 @@
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
         "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第七学期/单片机控制与应用实验"
+      }
+    ]
+  },
+  {
+    "name": "模拟与数字逻辑电路",
+    "major": "计算机科学与技术",
+    "semester": "第二学期",
+    "college": "",
+    "code": "",
+    "resources": [
+      {
+        "title": "模拟与数字逻辑电路｜原始资料",
+        "term": "第二学期",
+        "type": "原始资料",
+        "author": "Geraldxm 等",
+        "source": "Geraldxm/JLU-CS-Courses",
+        "rights": "保留原作者权利",
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第二学期/模拟与数字逻辑电路"
       }
     ]
   }
