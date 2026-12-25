@@ -1,0 +1,24 @@
+name: 分享课程资料
+description: 提供资料线索，审核后收录
+title: "[投稿] "
+body:
+  - type: textarea
+    attributes:
+      label: 课程名称、学院及课程代码（如有）
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 适用学期、资料类型和标题
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 内容简介与公开来源链接（勿含私密信息）
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 展示署名和分享授权依据
+    validations:
+      required: true

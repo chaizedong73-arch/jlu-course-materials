@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>吉大课程共建站</title>
+<style>
+body{max-width:950px;margin:auto;padding:5vw;background:#f5f7f5;color:#163a34;font:16px/1.65 system-ui}header{display:flex;justify-content:space-between;align-items:center}a{color:#006452}header a{background:#125948;color:white;padding:9px 16px;border-radius:8px;text-decoration:none}h1{font-size:clamp(28px,5vw,48px);margin:48px 0 8px}input{width:100%;box-sizing:border-box;font:inherit;padding:15px;border:1px solid #94b8ad;border-radius:10px}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:16px}article{background:white;padding:20px;border:1px solid #dae5df;border-radius:12px}h2{font-size:19px;margin:0 0 12px}p,small{color:#506b63}section{border-top:1px solid #ddd;padding:10px 0;overflow-wrap:anywhere}
+</style>
+<header>吉大课程共建站 · 非官方<a href="https://github.com/chaizedong73-arch/jlu-course-materials/issues/new?template=share.yml">分享课程资料</a></header>
+<h1>找一门课，看看同学们的资料</h1>
+<p>目前是私有预览。课程已建档，资料审核后才会显示。</p>
+<input type="search" aria-label="搜索课程资料" placeholder="输入课程名、学院、学期或资料关键词">
+<p id="summary" role="status">正在读取目录…</p><main></main>
+<script>
+const box=document.querySelector('input'),main=document.querySelector('main'),summary=document.querySelector('#summary');
+function add(parent,tag,text){const el=document.createElement(tag);el.textContent=text;parent.append(el);return el}
+function render(data){
+ main.replaceChildren();let count=0;
+ const words=box.value.trim().toLowerCase().split(/\s+/);
+ const match=text=>words.every(word=>text.toLowerCase().includes(word));
+ for(const c of data){
+  const label=[c.name,c.college,c.code].filter(Boolean).join(' · ');
+  const items=c.resources.filter(r=>match(label+' '+Object.values(r).join(' ')));
+  if(!match(label)&&!items.length)continue;
+  const card=add(main,'article','');add(card,'h2',label);
+  if(!items.length)add(card,'small','暂无已审核资料 · 欢迎首份投稿');
+  for(const r of items){
+   const row=add(card,'section','');
+   if(/^https:\/\//i.test(r.url))add(row,'a',r.title).href=r.url;else add(row,'strong',r.title);
+   add(row,'div',[r.term,r.type,r.author].join(' · '));add(row,'small',r.source+' · '+r.rights);count++;
+  }
+ }
+ summary.textContent=main.children.length?main.children.length+' 门课程 · '+count+' 份资料':'没有匹配项，换个关键词试试。';
+}
+fetch('catalog.json').then(r=>r.json()).then(data=>{box.oninput=()=>render(data);render(data)}).catch(()=>summary.textContent='目录加载失败，请使用本地服务预览。');
+</script></html>
