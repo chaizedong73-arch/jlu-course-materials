@@ -1,0 +1,21 @@
+
+<!--@GPT 2026-12-25T06:53-->
+# 局域网技术与组网工程实验
+
+计算机科学与技术 · 第七学期
+
+先对照本学期的实验要求，独立跑通一个最小示例，再对照参考材料检查结果。
+
+[浏览全部资料](https://github.com/Geraldxm/JLU-CS-Courses/tree/main/局域网技术与工程组网实验) · 来源：[Geraldxm/JLU-CS-Courses](https://github.com/Geraldxm/JLU-CS-Courses)，仅索引，不转载。
+
+### 文件速查
+
+- [局域网技术与工程组网实验-ppt组合.pdf](https://github.com/Geraldxm/JLU-CS-Courses/blob/main/%E5%B1%80%E5%9F%9F%E7%BD%91%E6%8A%80%E6%9C%AF%E4%B8%8E%E5%B7%A5%E7%A8%8B%E7%BB%84%E7%BD%91%E5%AE%9E%E9%AA%8C/%E5%B1%80%E5%9F%9F%E7%BD%91%E6%8A%80%E6%9C%AF%E4%B8%8E%E5%B7%A5%E7%A8%8B%E7%BB%84%E7%BD%91%E5%AE%9E%E9%AA%8C-ppt%E7%BB%84%E5%90%88.pdf)
+- [2011级《局域网技术与组网工程实验》期末考试试题A.doc](https://github.com/Geraldxm/JLU-CS-Courses/blob/main/%E5%B1%80%E5%9F%9F%E7%BD%91%E6%8A%80%E6%9C%AF%E4%B8%8E%E5%B7%A5%E7%A8%8B%E7%BB%84%E7%BD%91%E5%AE%9E%E9%AA%8C/%E9%A2%98%E5%BA%93/2011%E7%BA%A7%E3%80%8A%E5%B1%80%E5%9F%9F%E7%BD%91%E6%8A%80%E6%9C%AF%E4%B8%8E%E7%BB%84%E7%BD%91%E5%B7%A5%E7%A8%8B%E5%AE%9E%E9%AA%8C%E3%80%8B%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E9%A2%98A.doc)
+- [2011级《局域网技术与组网工程实验》期末考试试题A答案及评分标准.doc](https://github.com/Geraldxm/JLU-CS-Courses/blob/main/%E5%B1%80%E5%9F%9F%E7%BD%91%E6%8A%80%E6%9C%AF%E4%B8%8E%E5%B7%A5%E7%A8%8B%E7%BB%84%E7%BD%91%E5%AE%9E%E9%AA%8C/%E9%A2%98%E5%BA%93/2011%E7%BA%A7%E3%80%8A%E5%B1%80%E5%9F%9F%E7%BD%91%E6%8A%80%E6%9C%AF%E4%B8%8E%E7%BB%84%E7%BD%91%E5%B7%A5%E7%A8%8B%E5%AE%9E%E9%AA%8C%E3%80%8B%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E9%A2%98A%E7%AD%94%E6%A1%88%E5%8F%8A%E8%AF%84%E5%88%86%E6%A0%87%E5%87%86.doc)
+- [2011级《局域网技术与组网工程实验》期末考试试题B.doc](https://github.com/Geraldxm/JLU-CS-Courses/blob/main/%E5%B1%80%E5%9F%9F%E7%BD%91%E6%8A%80%E6%9C%AF%E4%B8%8E%E5%B7%A5%E7%A8%8B%E7%BB%84%E7%BD%91%E5%AE%9E%E9%AA%8C/%E9%A2%98%E5%BA%93/2011%E7%BA%A7%E3%80%8A%E5%B1%80%E5%9F%9F%E7%BD%91%E6%8A%80%E6%9C%AF%E4%B8%8E%E7%BB%84%E7%BD%91%E5%B7%A5%E7%A8%8B%E5%AE%9E%E9%AA%8C%E3%80%8B%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E9%A2%98B.doc)
+- [2011级《局域网技术与组网工程实验》期末考试试题B答案及评分标准.doc](https://github.com/Geraldxm/JLU-CS-Courses/blob/main/%E5%B1%80%E5%9F%9F%E7%BD%91%E6%8A%80%E6%9C%AF%E4%B8%8E%E5%B7%A5%E7%A8%8B%E7%BB%84%E7%BD%91%E5%AE%9E%E9%AA%8C/%E9%A2%98%E5%BA%93/2011%E7%BA%A7%E3%80%8A%E5%B1%80%E5%9F%9F%E7%BD%91%E6%8A%80%E6%9C%AF%E4%B8%8E%E7%BB%84%E7%BD%91%E5%B7%A5%E7%A8%8B%E5%AE%9E%E9%AA%8C%E3%80%8B%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E9%A2%98B%E7%AD%94%E6%A1%88%E5%8F%8A%E8%AF%84%E5%88%86%E6%A0%87%E5%87%86.doc)
+- [2012级《局域网技术与组网工程实验》期末考试试题A.doc](https://github.com/Geraldxm/JLU-CS-Courses/blob/main/%E5%B1%80%E5%9F%9F%E7%BD%91%E6%8A%80%E6%9C%AF%E4%B8%8E%E5%B7%A5%E7%A8%8B%E7%BB%84%E7%BD%91%E5%AE%9E%E9%AA%8C/%E9%A2%98%E5%BA%93/2012%E7%BA%A7%E3%80%8A%E5%B1%80%E5%9F%9F%E7%BD%91%E6%8A%80%E6%9C%AF%E4%B8%8E%E7%BB%84%E7%BD%91%E5%B7%A5%E7%A8%8B%E5%AE%9E%E9%AA%8C%E3%80%8B%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E9%A2%98A.doc)
+
+〔GPT·12-25 06:53〕
+<!--/@GPT-->
