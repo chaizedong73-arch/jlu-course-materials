@@ -3,7 +3,19 @@
     "name": "多传感器信息融合",
     "college": "",
     "code": "",
-    "resources": [{"title":"先找题再翻页｜融合习题、D-S 例题与八合一打印索引","term":"2026 秋","type":"开卷导读","author":"共建站整理","source":"12 讲与补充资料","rights":"原件待审核","url":"https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/多传感器信息融合"}]
+    "resources": [
+      {
+        "title": "先找题再翻页｜融合习题、D-S 例题与八合一打印索引",
+        "term": "2026 秋",
+        "type": "开卷导读",
+        "author": "共建站整理",
+        "source": "12 讲与补充资料",
+        "rights": "原件待审核",
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/集成电路科学与技术/第五学期/多传感器信息融合"
+      }
+    ],
+    "major": "集成电路科学与技术",
+    "semester": "第五学期"
   },
   {
     "name": "计算机网络",
@@ -21,7 +33,19 @@
     "name": "嵌入式系统",
     "college": "",
     "code": "",
-    "resources": [{"title":"先试一条 ARM 指令｜课件、作业与参考解析","term":"2026 秋","type":"开卷导读","author":"共建站整理","source":"第 1—5 章","rights":"原件待审核","url":"https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/嵌入式系统"}]
+    "resources": [
+      {
+        "title": "先试一条 ARM 指令｜课件、作业与参考解析",
+        "term": "2026 秋",
+        "type": "开卷导读",
+        "author": "共建站整理",
+        "source": "第 1—5 章",
+        "rights": "原件待审核",
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/集成电路科学与技术/第五学期/嵌入式系统"
+      }
+    ],
+    "major": "集成电路科学与技术",
+    "semester": "第五学期"
   },
   {
     "name": "离散数学",
