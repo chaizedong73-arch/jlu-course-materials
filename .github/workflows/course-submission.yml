@@ -25,12 +25,12 @@ jobs:
               values=dict(zip(parts[1::2],(x.strip() for x in parts[2::2])))
               errors=['请补充'+k for k in keys if values.get(k,'') in ('','_No response_','待填','无')]
               if errors:return errors
-              if not re.fullmatch('第(?:[一二三四五六七八九十]|十[一二])学期',values['学期']):errors.append('学期格式示例：第五学期')
+              if not re.fullmatch('大[一二三四五六][上下]',values['学期']):errors.append('学期格式示例：大三上')
               prefix=[values[k] for k in keys[:3]]
               for path in paths:
                   if path in ('README.md','catalog.json'):continue
                   bits=path.split('/')
-                  if len(bits)!=4 or bits[:3]!=prefix:errors.append('请按专业全称/第几学期/课程全称/文件名放置资料');break
+                  if len(bits)<4 or bits[:3]!=prefix:errors.append('请按专业全称/学期/课程全称/文件名放置资料');break
               return errors
           import json,os,urllib.request
           event=json.load(open(os.environ['GITHUB_EVENT_PATH']))

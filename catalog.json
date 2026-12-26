@@ -11,11 +11,11 @@
         "author": "共建站整理",
         "source": "12 讲与补充资料",
         "rights": "原件待审核",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第五学期/多传感器信息融合"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大三上/多传感器信息融合"
       }
     ],
     "major": "计算机科学与技术",
-    "semester": "第五学期"
+    "semester": "大三上"
   },
   {
     "name": "数据库管理",
@@ -32,378 +32,387 @@
   {
     "name": "程序设计基础",
     "major": "计算机科学与技术",
-    "semester": "第一学期",
+    "semester": "大一上",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "程序设计基础｜课程资料",
-        "term": "第一学期",
+        "term": "大一上",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第一学期/程序设计基础"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大一上/程序设计基础"
       }
     ]
   },
   {
     "name": "计算机科学导论",
     "major": "计算机科学与技术",
-    "semester": "第一学期",
+    "semester": "大一上",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "计算机科学导论｜课程资料",
-        "term": "第一学期",
+        "term": "大一上",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第一学期/计算机科学导论"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大一上/计算机科学导论"
       }
     ]
   },
   {
     "name": "程序设计基础课程设计",
     "major": "计算机科学与技术",
-    "semester": "第二学期",
+    "semester": "大一下",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "程序设计基础课程设计｜课程资料",
-        "term": "第二学期",
+        "term": "大一下",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第二学期/程序设计基础课程设计"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大一下/程序设计基础课程设计"
       }
     ]
   },
   {
     "name": "面向对象的程序设计",
     "major": "计算机科学与技术",
-    "semester": "第二学期",
+    "semester": "大一下",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "面向对象的程序设计｜课程资料",
-        "term": "第二学期",
+        "term": "大一下",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第二学期/面向对象的程序设计"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大一下/面向对象的程序设计"
       }
     ]
   },
   {
     "name": "基础物理学",
     "major": "计算机科学与技术",
-    "semester": "第二学期",
+    "semester": "大一下",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "基础物理学｜课程资料",
-        "term": "第二学期",
+        "term": "大一下",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第二学期/基础物理学"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大一下/基础物理学"
       }
     ]
   },
   {
     "name": "微积分AII",
     "major": "计算机科学与技术",
-    "semester": "第二学期",
+    "semester": "大一下",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "微积分AII｜课程资料",
-        "term": "第二学期",
+        "term": "大一下",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第二学期/微积分AII"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大一下/微积分AII"
       }
     ]
   },
   {
     "name": "数据结构",
     "major": "计算机科学与技术",
-    "semester": "第三学期",
+    "semester": "大二上",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "数据结构｜课程资料",
-        "term": "第三学期",
+        "term": "大二上",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第三学期/数据结构"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大二上/数据结构"
       }
     ]
   },
   {
     "name": "计算机组成原理",
     "major": "计算机科学与技术",
-    "semester": "第三学期",
+    "semester": "大二上",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "计算机组成原理｜课程资料",
-        "term": "第三学期",
+        "term": "大二上",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第三学期/计算机组成原理"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大二上/计算机组成原理"
       }
     ]
   },
   {
     "name": "离散数学II",
     "major": "计算机科学与技术",
-    "semester": "第三学期",
+    "semester": "大二上",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "离散数学II｜课程资料",
-        "term": "第三学期",
+        "term": "大二上",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第三学期/离散数学II"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大二上/离散数学II"
       }
     ]
   },
   {
     "name": "数学建模",
     "major": "计算机科学与技术",
-    "semester": "第三学期",
+    "semester": "大二上",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "数学建模｜课程资料",
-        "term": "第三学期",
+        "term": "大二上",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第三学期/数学建模"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大二上/数学建模"
       }
     ]
   },
   {
     "name": "操作系统",
     "major": "计算机科学与技术",
-    "semester": "第四学期",
+    "semester": "大二下",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "操作系统｜课程资料",
-        "term": "第四学期",
+        "term": "大二下",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第四学期/操作系统"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大二下/操作系统"
       }
     ]
   },
   {
     "name": "Linux实践",
     "major": "计算机科学与技术",
-    "semester": "第四学期",
+    "semester": "大二下",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "Linux实践｜课程资料",
-        "term": "第四学期",
+        "term": "大二下",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第四学期/Linux实践"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大二下/Linux实践"
       }
     ]
   },
   {
     "name": "计算机系统结构",
     "major": "计算机科学与技术",
-    "semester": "第四学期",
+    "semester": "大二下",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "计算机系统结构｜课程资料",
-        "term": "第四学期",
+        "term": "大二下",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第四学期/计算机系统结构"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大二下/计算机系统结构"
       }
     ]
   },
   {
     "name": "微机系统",
     "major": "计算机科学与技术",
-    "semester": "第四学期",
+    "semester": "大二下",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "微机系统｜课程资料",
-        "term": "第四学期",
+        "term": "大二下",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第四学期/微机系统"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大二下/微机系统"
       }
     ]
   },
   {
     "name": "概率论与数理统计",
     "major": "计算机科学与技术",
-    "semester": "第四学期",
+    "semester": "大二下",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "概率论与数理统计｜课程资料",
-        "term": "第四学期",
+        "term": "大二下",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第四学期/概率论与数理统计"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大二下/概率论与数理统计"
       }
     ]
   },
   {
     "name": "Java程序设计",
     "major": "计算机科学与技术",
-    "semester": "第四学期",
+    "semester": "大二下",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "Java程序设计｜课程资料",
-        "term": "第四学期",
+        "term": "大二下",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第四学期/Java程序设计"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大二下/Java程序设计"
       }
     ]
   },
   {
     "name": "计算机网络",
     "major": "计算机科学与技术",
-    "semester": "第五学期",
+    "semester": "大三上",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "计算机网络｜课程资料",
-        "term": "第五学期",
+        "term": "大三上",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第五学期/计算机网络"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大三上/计算机网络"
+      },
+      {
+        "title": "吉井解学资料：经典历年题及详解",
+        "term": "大三上",
+        "type": "历年题",
+        "author": "吉井解学资料",
+        "source": "课程资料整理",
+        "rights": "保留原作者权利",
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大三上/计算机网络/吉井解学资料：经典历年题及详解"
       }
     ]
   },
   {
     "name": "数据库系统原理",
     "major": "计算机科学与技术",
-    "semester": "第五学期",
+    "semester": "大三上",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "数据库系统原理｜课程资料",
-        "term": "第五学期",
+        "term": "大三上",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第五学期/数据库系统原理"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大三上/数据库系统原理"
       }
     ]
   },
   {
     "name": "编译原理与实现",
     "major": "计算机科学与技术",
-    "semester": "第五学期",
+    "semester": "大三上",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "编译原理与实现｜课程资料",
-        "term": "第五学期",
+        "term": "大三上",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第五学期/编译原理与实现"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大三上/编译原理与实现"
       }
     ]
   },
   {
     "name": "人工智能基础",
     "major": "计算机科学与技术",
-    "semester": "第五学期",
+    "semester": "大三上",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "人工智能基础｜课程资料",
-        "term": "第五学期",
+        "term": "大三上",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第五学期/人工智能基础"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大三上/人工智能基础"
       }
     ]
   },
   {
     "name": "嵌入式系统",
     "major": "计算机科学与技术",
-    "semester": "第五学期",
+    "semester": "大三上",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "嵌入式系统｜课程资料",
-        "term": "第五学期",
+        "term": "大三上",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第五学期/嵌入式系统"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大三上/嵌入式系统"
       },
       {
         "title": "先试一条 ARM 指令｜课件、作业与参考解析",
@@ -412,187 +421,187 @@
         "author": "共建站整理",
         "source": "第 1—5 章",
         "rights": "原件待审核",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第五学期/嵌入式系统"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大三上/嵌入式系统"
       }
     ]
   },
   {
     "name": "自然语言处理",
     "major": "计算机科学与技术",
-    "semester": "第五学期",
+    "semester": "大三上",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "自然语言处理｜课程资料",
-        "term": "第五学期",
+        "term": "大三上",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第五学期/自然语言处理"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大三上/自然语言处理"
       }
     ]
   },
   {
     "name": "计算机图形学",
     "major": "计算机科学与技术",
-    "semester": "第五学期",
+    "semester": "大三上",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "计算机图形学｜课程资料",
-        "term": "第五学期",
+        "term": "大三上",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第五学期/计算机图形学"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大三上/计算机图形学"
       }
     ]
   },
   {
     "name": "软件工程",
     "major": "计算机科学与技术",
-    "semester": "第六学期",
+    "semester": "大三下",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "软件工程｜课程资料",
-        "term": "第六学期",
+        "term": "大三下",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第六学期/软件工程"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大三下/软件工程"
       }
     ]
   },
   {
     "name": "网络协议实验",
     "major": "计算机科学与技术",
-    "semester": "第六学期",
+    "semester": "大三下",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "网络协议实验｜课程资料",
-        "term": "第六学期",
+        "term": "大三下",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第六学期/网络协议实验"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大三下/网络协议实验"
       }
     ]
   },
   {
     "name": "计算机英语",
     "major": "计算机科学与技术",
-    "semester": "第六学期",
+    "semester": "大三下",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "计算机英语｜课程资料",
-        "term": "第六学期",
+        "term": "大三下",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第六学期/计算机英语"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大三下/计算机英语"
       }
     ]
   },
   {
     "name": "编译原理课程设计",
     "major": "计算机科学与技术",
-    "semester": "第六学期",
+    "semester": "大三下",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "编译原理课程设计｜课程资料",
-        "term": "第六学期",
+        "term": "大三下",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第六学期/编译原理课程设计"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大三下/编译原理课程设计"
       }
     ]
   },
   {
     "name": "软件工程课程设计",
     "major": "计算机科学与技术",
-    "semester": "第七学期",
+    "semester": "大四上",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "软件工程课程设计｜课程资料",
-        "term": "第七学期",
+        "term": "大四上",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第七学期/软件工程课程设计"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大四上/软件工程课程设计"
       }
     ]
   },
   {
     "name": "局域网技术与组网工程实验",
     "major": "计算机科学与技术",
-    "semester": "第七学期",
+    "semester": "大四上",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "局域网技术与组网工程实验｜课程资料",
-        "term": "第七学期",
+        "term": "大四上",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第七学期/局域网技术与组网工程实验"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大四上/局域网技术与组网工程实验"
       }
     ]
   },
   {
     "name": "单片机控制与应用实验",
     "major": "计算机科学与技术",
-    "semester": "第七学期",
+    "semester": "大四上",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "单片机控制与应用实验｜课程资料",
-        "term": "第七学期",
+        "term": "大四上",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "https://github.com/Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利，公开前核实",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第七学期/单片机控制与应用实验"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大四上/单片机控制与应用实验"
       }
     ]
   },
   {
     "name": "模拟与数字逻辑电路",
     "major": "计算机科学与技术",
-    "semester": "第二学期",
+    "semester": "大一下",
     "college": "",
     "code": "",
     "resources": [
       {
         "title": "模拟与数字逻辑电路｜课程资料",
-        "term": "第二学期",
+        "term": "大一下",
         "type": "课程资料",
         "author": "Geraldxm 等",
         "source": "Geraldxm/JLU-CS-Courses",
         "rights": "保留原作者权利",
-        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/第二学期/模拟与数字逻辑电路"
+        "url": "https://github.com/chaizedong73-arch/jlu-course-materials/tree/main/计算机科学与技术/大一下/模拟与数字逻辑电路"
       }
     ]
   }

@@ -5,13 +5,13 @@ body:
 - type: input
   attributes:
     label: 专业全称
-    description: 按培养方案填写，例如集成电路科学与技术
+    description: 按培养方案填写，例如计算机科学与技术
   validations:
     required: true
 - type: input
   attributes:
     label: 学期
-    description: 用中文序数，例如第五学期
+    description: 用年级和学期，例如大三上
   validations:
     required: true
 - type: input
